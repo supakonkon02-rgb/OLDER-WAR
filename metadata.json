@@ -1,0 +1,6 @@
+{
+  "name": "INTERACTIVE 2D ADVENTURE – OLDER WAR",
+  "description": "เกมผจญภัย 2 มิติ/สามมิติแนว Turn-Based ธีมประวัติศาสตร์อยุธยา ควบคุมตัวละครออกสกิล ทำภารกิจ เก็บไอเทม และกอบกู้แผ่นดินด้วย Three.js WebGL",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
